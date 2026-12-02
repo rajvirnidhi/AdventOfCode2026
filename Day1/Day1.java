@@ -5,7 +5,7 @@ class Day1{
     public static void main(String[] args) throws FileNotFoundException, IOException{
         
         List<Integer> list = new ArrayList<>();
-        BufferedReader br = new BufferedReader(new FileReader("C:\\Users\\RaNi409\\OneDrive - HP Inc\\AdventOfCode2026\\Day1\\input.txt"));
+        BufferedReader br = new BufferedReader(new FileReader("input.txt"));
         String line;
 
         while ((line = br.readLine()) != null) {
